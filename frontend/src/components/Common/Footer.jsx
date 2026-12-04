@@ -15,7 +15,7 @@ const Footer = () => {
             Be the first to hear about the new product , exclusive events and
             online offers.
           </p>
-          <p className="text-sm font-medium text-gray-600 mb-6">
+          <p className="text-sm font-medium text-gray-600 mb-6 lg:whitespace-nowrap">
             Sign up and get 10% off on your first order
           </p>
 
