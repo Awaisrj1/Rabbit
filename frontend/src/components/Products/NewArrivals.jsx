@@ -176,7 +176,7 @@ const NewArrivals = () => {
         </p>
 
         {/* Scroll Button */}
-        <div className="absolute right-4 -bottom-7.5 flex gap-3">
+        <div className="flex justify-end space-x-2 sm:absolute sm:right-4 sm:-bottom-7.5">
           <button
             onClick={() => scroll("left")}
             disabled={!canScrollLeft}
