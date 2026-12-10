@@ -53,7 +53,7 @@ const similarProducts = [
 
 
 const ProductDetails = () => {
-  const [mainImage, setMainImage] = useState("");
+  const [mainImage, setMainImage] = useState(selectedProduct.images[0]?.url || "");
   const [selectedSize, setSelectedSize] = useState("");
   const [selectedColor, setSelectedColor] = useState("");
   const [quantity, setQuantity] = useState(1);
@@ -165,7 +165,7 @@ const ProductDetails = () => {
                   <button
                     key={size}
                     onClick={() => setSelectedSize(size)}
-                    className={`px-4 py-2 rounded border ${selectedSize === size ? "bg-black text-white" : ""}`}
+                    className={`px-4 py-2 rounded border ${selectedSize === size ? "bg-black text-white" :""}`}
                   >
                     {size}
                   </button>
